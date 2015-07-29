@@ -1,6 +1,6 @@
 Get the prerequisites:
 ```sh
-sudo apt-get install cmake coinor-libclp-dev coinor-libcoinutils-dev coinor-libosi-dev doxygen bison flex`
+sudo apt-get install cmake coinor-libclp-dev coinor-libcoinutils-dev coinor-libosi-dev doxygen bison flex
 ```
 
 Create a new directory:
