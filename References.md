@@ -16,7 +16,7 @@
    
 >
 	@paper{ICAPS136047,
-		 author = {Chiara Piacentini and Varvara Alimisis and Maria Fox and Derek Long},
+		author = {Chiara Piacentini and Varvara Alimisis and Maria Fox and Derek Long},
 		title = {Combining a Temporal Planner with an External Solver for the Power Balancing Problem in an Electricity Network},
 		conference = {International Conference on Automated Planning and Scheduling},
 		year = {2013},
