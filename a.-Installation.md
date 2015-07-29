@@ -1,1 +1,27 @@
-Installation
+Get the prerequisites:
+```sh
+sudo apt-get install cmake coinor-libclp-dev coinor-libcoinutils-dev coinor-libosi-dev doxygen bison flex`
+```
+
+Create a new directory:
+```sh
+mkdir popf-tif
+cd popf-tif
+```
+
+Get the code:
+```sh
+git clone https://github.com/chiarapiacentini/popf-tif src
+```
+
+Configure the sources for building:
+```sh
+cd src
+./build-instructions.txt 
+```
+
+Build the planner:
+```sh
+cd ../release
+make popf3-clp 
+```
