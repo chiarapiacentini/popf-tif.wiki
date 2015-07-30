@@ -29,7 +29,13 @@ list<string> getDependencies()
 
 ```cpp
 /***
-returns the names and the values of V^{special} variables
+returns the names and the values of V^{special} variables,
+given the names and the values of the V^{dep} variables
 */
-map<string,double> callExternalSolver(map<string,double> initialState, bool isHeuristic)
+map<string,double> callExternalSolver(map<string,double> initialState)
 ```
+
+### Example of external solver
+
+AC power flow equations solver. 
+
