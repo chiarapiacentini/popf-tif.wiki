@@ -25,3 +25,5 @@ Build the planner:
 cd ../release
 make popf3-clp 
 ```
+
+Once POPF-TIF has been compiled, the executable popf3-clp is created in the folder popf.
