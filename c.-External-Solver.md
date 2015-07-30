@@ -37,5 +37,4 @@ map<string,double> callExternalSolver(map<string,double> initialState)
 
 ### Example of external solver
 
-AC power flow equations solver. 
-
+[AC power flow equations solver.](https://github.com/chiarapiacentini/popf-tif-ac-solver/wiki/b.-Get-started)
